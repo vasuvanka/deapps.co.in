@@ -10,8 +10,9 @@ Official repository and website for **deApps** ([deapps.co.in](https://deapps.co
 
 | Product | Role | Status & Store Link |
 | :--- | :--- | :--- |
+| **DeOS** | Sovereign, Calm Mobile Operating System | In Development · Zero Telemetry Core |
 | **OpenPause** | Mindful App Gatekeeper | [Google Play](https://play.google.com/store/apps/details?id=in.co.deapps.openpause) · v1.0.0 |
-| **deLauncher** | The Quiet Luxury Android Launcher | [Google Play](https://play.google.com/store/apps/details?id=in.co.deapps.delauncher) · v1.0.0 |
+| **deLauncher** | The Quiet Luxury Android Launcher (featuring Pandu) | [Google Play](https://play.google.com/store/apps/details?id=in.co.deapps.delauncher) · v1.0.0 |
 | **deMusic** | Pure, Local, Distraction-Free Audio | [Google Play](https://play.google.com/store/apps/details?id=in.co.deapps.demusic) · v1.0.0 |
 
 ---

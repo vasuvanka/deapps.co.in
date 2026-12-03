@@ -217,7 +217,7 @@ const launcherData = [
   { id: 'arun', title: 'Arun', subtitle: 'Mobile · +91 98400 12345', category: 'people', actions: ['Call', 'Message', 'WhatsApp'] },
   { id: 'alarm_6am', title: 'Set Alarm for 6:00 AM', subtitle: 'Clock Provider · Morning Focus', category: 'actions', actions: ['Create Alarm'] },
   { id: 'wifi', title: 'Wi-Fi Settings', subtitle: 'System Settings · Connectivity', category: 'actions', actions: ['Open Settings'] },
-  { id: 'pdf_doc', title: 'deSuite-Architecture-TRD.pdf', subtitle: 'Local Document · Downloads (2.4 MB)', category: 'files', actions: ['Open', 'Share'] },
+  { id: 'pdf_doc', title: 'DeOS-Architecture-TRD.pdf', subtitle: 'Local Document · Downloads (2.4 MB)', category: 'files', actions: ['Open', 'Share'] },
   { id: 'calm_profile', title: 'Activate Calm Mode', subtitle: 'Focus Profile · Intentional Home', category: 'actions', actions: ['Activate Profile'] },
   { id: 'police', title: 'Police', subtitle: 'Emergency Service · 100', category: 'people', actions: ['Call', 'SMS', 'WhatsApp', 'Pay'] },
   { id: 'phone', title: 'Dial Pad', subtitle: 'Call & WhatsApp unsaved numbers', category: 'actions', actions: ['Open Dial Pad'] },
@@ -226,7 +226,7 @@ const launcherData = [
   { id: 'calendar', title: 'Calendar', subtitle: 'Schedule · Nov 18', category: 'apps', actions: ['Agenda', 'Add Event'] },
   { id: 'music', title: 'deMusic', subtitle: 'Offline Audio Sanctuary', category: 'apps', actions: ['Play Sanctuary', 'Queue'] },
   { id: 'openpause', title: 'OpenPause', subtitle: 'Mindful Gatekeeper · Active', category: 'apps', actions: ['Settings', 'Stats'] },
-  { id: 'vault', title: 'deVault & App Vault', subtitle: 'Productivity · On-Device', category: 'apps', actions: ['Open'] },
+  { id: 'vault', title: 'DeOS Vault & Files', subtitle: 'Productivity · On-Device', category: 'apps', actions: ['Open'] },
   { id: 'work_notes', title: 'Q4 Product Roadmap.md', subtitle: 'Local Document · 48 KB', category: 'files', actions: ['View', 'Edit'] }
 ];
 

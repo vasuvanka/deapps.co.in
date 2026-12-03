@@ -2284,11 +2284,11 @@ dialog::backdrop {
 }
 
 /* ==========================================================================
-   deSuite & Technical Architecture (TRD) Styling
+   DeOS & Technical Architecture (TRD) Styling
    ========================================================================== */
 
-/* Suite status tags */
-.suite-status-tag {
+/* DeOS & Product status tags */
+.deos-status-tag {
   display: inline-block;
   font-family: var(--font-mono);
   font-size: 10px;
@@ -2301,13 +2301,13 @@ dialog::backdrop {
   width: fit-content;
 }
 
-.suite-status-tag.live {
+.deos-status-tag.live {
   background: var(--champagne-container);
   color: var(--champagne-light);
   border: 1px solid var(--champagne-base);
 }
 
-.suite-status-tag.in-dev {
+.deos-status-tag.in-dev {
   background: var(--surface-container-highest);
   color: var(--text-secondary);
   border: 1px solid var(--surface-border);
